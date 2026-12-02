@@ -11,6 +11,9 @@
 1-4-de-finale-m-arnaldi-ita-m-berrettini-ita-7-5-5-2-w-o-arnaldi-rejoint-cobolli-en-demi-finales-29262988.html
 1-4-de-finale-messieurs-suede-suisse-21-17-19-21-15-11-la-paire-suisse-s-incline-au-tie-break-29329362.html
 1-4-de-finale-t-fritz-usa-a-zverev-ger-4-6-4-6-2-6-l-allemand-peut-rever-de-reussir-le-double-roland-garros-wimbledon-29297970.html
+1-8-de-finale-stade-lausanne-ouchy-fc-sion-3-2-le-resume-de-la-rencontre-29435915.html
+1-8e-de-finale-lausanne-grasshopper-5-1-la-reaction-d-enzo-molebe-auteur-d-un-double-29434841.html
+1-8e-de-finale-lausanne-grasshopper-5-1-le-resume-de-la-rencontre-29434827.html
 10e-journee-saint-gall-lausanne-1-0-le-resume-de-la-rencontre-29382589.html
 10e-journee-servette-chenois-rapperswil-3-3-le-resume-de-la-rencontre-29402005.html
 10e-journee-servette-sion-3-0-le-resume-de-la-rencontre-29382105.html
@@ -333,6 +336,8 @@ barrages-aller-lech-poznan-thoune-7-0-29334068.html
 barrages-retour-ajax-sion-5-3-le-resume-de-la-rencontre-29340331.html
 barrages-retour-st-gall-nordsjaelland-2-3-le-resume-de-la-recontre-29340310.html
 barrages-retour-thoune-lech-poznan-2-2-le-resume-de-la-rencontre-29340305.html
+barrages-suisse-autriche-0-1-le-resume-de-la-rencontre-29434791.html
+barrages-suisse-autriche-0-1-smilla-vallotto-revient-sur-la-defaite-des-suissesses-29434804.html
 basketball-euro-2029-l-equipe-de-suisse-s-incline-pour-son-premier-match-des-pre-qualifications-29342264.html
 basketball-immersion-parmi-les-lions-de-geneve-a-l-aube-de-la-coupe-d-europe-29409808.html
 basketball-les-defis-du-nouvel-entraineur-thibaut-petit-29342265.html
@@ -385,6 +390,7 @@ clip-broc-raiford-29344553.html
 clip-the-nines-japon-29215814.html
 cluj-napoca-rou-phase-de-groupes-suisse-turquie-23-25-19-25-19-25-l-equipe-de-suisse-s-incline-en-3-sets-29355894.html
 comment-la-nati-prepare-une-seance-de-tirs-au-but-29291145.html
+coumba-sow-un-investissement-bien-au-dela-du-terrain-29435327.html
 coup-dur-manzambi-blesse-avant-la-colombie-29296384.html
 coupe-du-monde-2026-la-suisse-une-habituee-de-la-competition-29107474.html
 crans-montana-descente-messieurs-alessio-miggiano-sui-signe-son-2e-meilleur-resultat-en-coupe-du-monde-29136699.html
@@ -395,6 +401,7 @@ crans-montana-descente-messieurs-meilleur-resultat-dans-sa-carriere-pour-lars-ro
 crans-montana-sui-descente-dames-lindsey-vonn-usa-chute-lourdement-29134988.html
 crans-montana-sui-super-g-dames-malorie-blanc-sui-29136080.html
 cs-ski-2026-version-floutee-29425100.html
+cyberharcelement-quelle-responsabilite-pour-les-plateformes-29435775.html
 cyclisme-l-avenement-de-paul-seixas-fra-au-tour-de-lombardie-29382706.html
 cyclisme-l-avenir-du-cyclisme-suisse-29382708.html
 cyclisme-la-vuelta-la-grosse-chute-pour-tadej-pogacar-slo-29342268.html
@@ -628,6 +635,7 @@ hockey-sur-glace-portrait-de-jade-surdez-jeune-attaquante-du-lausanne-hc-2937583
 hockey-sur-glace-tour-d-horizon-de-la-23e-journee-de-lna-29423958.html
 hockey-un-nouveau-souffle-a-ajoie-29382717.html
 hockey-zurich-fribourg-5-4ap-zurich-intouchable-29382716.html
+hommage-a-madeleine-berthod-29434638.html
 il-met-28-ans-pour-rentrer-chez-lui-a-pied-29364476.html
 il-participe-a-morat-fribourg-avec-une-armure-29376883.html
 il-y-a-5-ans-pile-la-suisse-eliminait-la-france-a-l-euro-29288329.html
@@ -924,6 +932,7 @@ news-nuit-de-la-glisse-2026-29386476.html
 news-waterslide-2026-29215812.html
 nhl-presentation-de-la-saison-2026-27-29373909.html
 noah-okafor-offre-la-victoire-a-leeds-29410325.html
+noe-ponti-en-bronze-29435528.html
 nyakossi-c-est-la-premiere-fois-que-je-vois-autant-de-romands-et-de-genevois-en-equipe-nationale-29414437.html
 odermatt-a-propos-de-sa-preparation-esivale-29371265.html
 ol-lyonnes-un-geant-du-foot-feminin-29364520.html
@@ -954,9 +963,12 @@ paris-fra-finale-1500m-johannes-liebmann-ger-ameliore-le-record-du-monde-de-plus
 paris-fra-finale-4x100m-4-nages-nouveau-record-de-suisse-en-3-32-49-29330111.html
 pas-content-triple-pour-dembele-29288047.html
 pas-facile-de-convaincre-un-sponsor-richard-chassot-patron-du-tour-de-romandie-29420371.html
+pekin-chn-100m-brasse-demi-finales-antoine-viquerat-sui-se-classe-7e-de-sa-serie-29435730.html
 pekin-chn-200m-4-nages-or-et-record-du-monde-pour-leon-marchand-fra-29434295.html
+pekin-chn-50m-papillon-c-est-un-resultat-solide-se-confie-noe-ponti-sui-29435622.html
 pekin-chn-50m-papillon-demi-finale-noe-ponti-prend-la-2e-place-et-se-hisse-en-finale-29434136.html
 pekin-chn-50m-papillon-demi-finale-noe-ponti-se-classe-2e-de-sa-serie-et-se-hisse-en-finale-29434165.html
+pekin-chn-50m-papillon-le-tessinois-noe-ponti-decroche-le-bronze-29435409.html
 porto-por-portugal-suisse-33-28-premier-match-de-preparation-pour-la-nati-29406185.html
 portrait-elias-schwarzler-29329297.html
 portrait-romain-allemand-29182740.html
