@@ -1,11 +1,11 @@
 {
   "anomalies": 12,
   "dossiers": 5178,
-  "generated_at": "2026-12-01T14:45:56+00:00",
+  "generated_at": "2026-12-02T05:25:41+00:00",
   "mortes": 148,
   "par_hote": {
-    "www.rts.ch": 472163
+    "www.rts.ch": 472186
   },
-  "urls": 472163,
-  "vivantes_ou_non_verifiees": 472015
+  "urls": 472186,
+  "vivantes_ou_non_verifiees": 472038
 }
