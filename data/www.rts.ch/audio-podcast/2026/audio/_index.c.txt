@@ -402,6 +402,8 @@ comment-debusquer-le-bullshit-dans-les-decisions-en-entreprise-29387644.html
 comment-devenir-sapeur-pompier-volontaire-29112761.html
 comment-dialoguer-entre-compositeur-et-realisateur-29446035.html
 comment-dialoguer-entre-compositeur-et-realisateur-29446105.html
+comment-encadrer-l-ia-le-defi-des-gouvernements-29449809.html
+comment-encadrer-l-ia-le-defi-des-gouvernements-29449819.html
 comment-est-compose-et-comment-fonctionne-un-pied-pieds-1-5-29417552.html
 comment-expliquer-la-baisse-de-la-natalite-en-suisse-29109147.html
 comment-expliquer-la-multiplication-des-arrets-de-travail-29369631.html
@@ -443,6 +445,7 @@ comment-le-scandale-nvidia-expose-les-failles-americaines-face-a-la-chine-294137
 comment-le-scandale-nvidia-expose-les-failles-americaines-face-a-la-chine-29414273.html
 comment-les-animaux-et-les-plantes-evoluent-pour-s-adapter-a-nos-villes-29397805.html
 comment-les-animaux-se-soignent-ils-29313834.html
+comment-les-dynamiques-d-emprises-peuvent-influencer-la-facon-dont-les-faits-sont-juges-dans-les-tribunaux-29449707.html
 comment-les-enfants-apprennent-a-lire-enfance-3-5-29398916.html
 comment-les-enfants-gerent-leurs-emotions-enfance-4-5-29399836.html
 comment-les-enfants-percoivent-le-monde-enfance-2-5-29397965.html
@@ -696,6 +699,7 @@ culture-p-29442148.html
 culture-p-29444989.html
 culture-p-29447410.html
 culture-p-29448414.html
+culture-p-29449724.html
 curves-le-projet-a-deux-batteries-de-noe-tavelli-29422953.html
 cwr-les-cousines-sauvages-de-nos-cultures-une-assurance-genetique-pour-l-agriculture-suisse-29164616.html
 cyclisme-la-81eme-edition-de-la-vuelta-demarre-a-monaco-29335504.html
