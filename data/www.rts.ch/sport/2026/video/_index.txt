@@ -75,6 +75,8 @@
 18-buts-en-18-matches-de-coupe-du-monde-pour-mbappe-29291352.html
 18e-journee-lausanne-saint-gall-2-2-le-resume-de-la-rencontre-29453681.html
 18e-journee-lausanne-st-gall-2-2-la-reaction-du-capitaine-olivier-custodio-29453677.html
+18e-journee-servette-yb-1-2-le-resume-de-la-rencontre-29454181.html
+18e-journee-thoune-sion-0-1-le-resume-de-la-rencontre-29454186.html
 1er-match-et-3-cartons-rouges-29272179.html
 1er-tour-barrages-la-suisse-mene-3-0-apres-le-succes-de-la-paire-stricker-paul-6-4-7-6-29143542.html
 1er-tour-barrages-mika-brunold-s-impose-6-2-6-2-contre-le-tunisien-aziz-ouakaa-29143582.html
@@ -503,6 +505,9 @@ du-meme-quartier-jusqu-a-la-nati-29366627.html
 dzemaili-le-heros-malheureux-du-suisse-argentine-2014-29300551.html
 eape-9-nice-nice-d-vollering-ned-conserve-son-maillot-jaune-29324052.html
 engelberg-grand-tremplin-dames-nozomi-maruyama-jpn-decroche-la-premiere-place-avec-un-total-de-284-7-points-29453512.html
+engelberg-sui-grand-tremplin-messieurs-carton-plein-dans-a-obwald-pour-marius-lindvik-nor-29454149.html
+engelberg-sui-grand-tremplin-messieurs-gregor-deschwanden-sui-dans-le-top-10-29454157.html
+engelberg-sui-grand-tremplin-messieurs-remo-imhof-29454145.html
 escrime-l-exploit-de-lucas-malcotti-qui-decroche-le-titre-de-champion-du-monde-29313387.html
 escrime-lucas-malcotti-le-nouveau-champion-du-monde-est-l-invite-de-la-soiree-29318700.html
 espagne-suisse-53-14-la-suisse-s-incline-en-terre-espagnole-29151851.html
@@ -867,6 +872,7 @@ le-j-c-est-le-s-comment-bien-monter-29371282.html
 le-lancer-de-baton-de-mcgrath-apres-son-elimination-29425116.html
 le-mag-a-toute-vitesse-entretien-avec-franjo-von-allmen-sui-triple-champion-olympique-29375834.html
 le-mag-bien-dans-ses-baskets-29369024.html
+le-mag-crise-de-croissance-le-volleyball-feminin-pro-et-ses-difficultes-financieres-29454287.html
 le-mag-entraineures-en-devenir-29115006.html
 le-mag-filmer-le-sport-pas-le-corps-29342272.html
 le-mag-l-antidopage-dans-le-sang-29237967.html
@@ -1032,6 +1038,7 @@ nassim-zoukit-revient-sur-son-passe-de-joueur-livreur-29410335.html
 natation-noe-ponti-bat-le-record-d-europe-du-200m-papillon-en-petit-bassin-29416760.html
 natation-virages-et-coulees-les-cles-pour-performer-en-petit-bassin-29416761.html
 national-league-le-gshc-entame-l-annee-avec-des-victoires-contre-zurich-5-3-et-bern-3-0-29107476.html
+national-league-le-point-sur-la-situation-du-hc-bienne-29454288.html
 national-league-les-aigles-s-inclinent-5-1-contre-zurich-29396199.html
 national-league-servette-gagne-son-deplacement-a-kloten-5-3-29416759.html
 national-league-une-violente-bagarre-en-marge-du-match-fribourg-lausanne-29396198.html
@@ -1053,6 +1060,7 @@ on-a-parle-fifa-avec-me-zen-ruffinen-29439711.html
 on-a-rencontre-le-createur-de-la-bague-de-gotteron-29357080.html
 on-a-rencontre-les-fans-de-la-nati-a-san-francisco-29273148.html
 on-a-teste-l-attelage-avec-jerome-voutaz-29440528.html
+on-a-teste-la-coupe-de-noel-29454346.html
 on-a-vecu-le-barrage-autriche-suisse-29440525.html
 on-a-vecu-une-belle-aventure-29451793.html
 on-denature-le-foot-avec-ces-pauses-fraicheur-29274857.html
@@ -1080,6 +1088,7 @@ paris-fra-finale-1500m-johannes-liebmann-ger-ameliore-le-record-du-monde-de-plus
 paris-fra-finale-4x100m-4-nages-nouveau-record-de-suisse-en-3-32-49-29330111.html
 pas-content-triple-pour-dembele-29288047.html
 pas-facile-de-convaincre-un-sponsor-richard-chassot-patron-du-tour-de-romandie-29420371.html
+patinage-artistique-championnats-de-suisse-leandra-tzimpoukakis-triomphe-29454278.html
 pekin-chn-1-2-finale-50m-libre-l-americaine-kate-douglass-bat-le-record-du-monde-en-22-65-29438360.html
 pekin-chn-100m-brasse-demi-finales-antoine-viquerat-sui-se-classe-7e-de-sa-serie-29435730.html
 pekin-chn-200m-4-nages-or-et-record-du-monde-pour-leon-marchand-fra-29434295.html
@@ -1170,6 +1179,7 @@ revivez-tous-les-buts-de-la-16e-journee-29439235.html
 revivez-tous-les-buts-de-la-17e-journee-29447186.html
 revivez-tous-les-buts-de-la-9e-journee-29362719.html
 revivez-tous-les-buts-des-matches-en-retard-de-la-4e-journee-29359400.html
+revoyez-tous-buts-de-la-18e-journee-29454340.html
 rio-de-janeiro-bra-bresil-suisse-match-2-stan-wawrinka-s-incline-4-6-7-6-7-4-6-4-face-a-gustavo-heide-l-a-suisse-est-menee-2-0-29361641.html
 rio-de-janeiro-bra-bresil-suisse-match-3-la-paire-helvetique-s-incline-en-double-pour-finir-29362175.html
 rio-de-janeiro-bre-bresil-suisse-match-1-fonseca-bat-stricker-4-6-6-3-6-2-et-offre-le-premier-point-au-bresil-29361563.html
@@ -1213,6 +1223,8 @@ sailgp-geneve-regate-2b-l-equipage-suisse-remporte-sa-course-sur-le-leman-293621
 samuel-essende-ne-fait-pas-du-record-de-jean-pierre-nsame-une-priorite-29446097.html
 samuel-essende-revient-sur-son-enfance-en-banlieue-parisienne-29446093.html
 sara-perche-ti-amo-pour-feter-le-titre-d-antonelli-29402794.html
+saut-a-ski-engelberg-sui-carton-plein-a-obwald-pour-marius-lindvik-nor-avant-la-tournee-des-4-tremplins-29454279.html
+saut-a-ski-rencontre-avec-sandro-hauswirth-etoile-montante-du-saut-a-ski-suisse-29454280.html
 schladming-aut-geant-messieurs-2e-manche-alban-elezi-cannaferina-fra-complete-le-podium-29131889.html
 schladming-aut-geant-messieurs-2e-manche-la-magnifique-course-de-loic-meillard-sui-victorieux-29131891.html
 schladming-aut-geant-messieurs-2e-manche-la-performance-de-marco-odermatt-sui-29131862.html
@@ -1227,11 +1239,15 @@ silesie-pol-100m-messieurs-oblique-seville-jam-s-impose-en-9-83-29335954.html
 sion-remporte-le-derby-du-rhone-29424841.html
 ski-alpin-a-j-6-du-depart-de-la-saison-de-ski-alpin-comment-les-athletes-suisses-gerent-leur-preparation-29389510.html
 ski-alpin-a-la-rencontre-de-camille-rast-sui-qui-revient-sur-le-week-end-de-kranjska-gora-29114999.html
+ski-alpin-alta-badia-ita-lucas-pinheiro-braathen-encore-intouchable-en-geant-meillard-2e-29454285.html
 ski-alpin-beaver-creek-usa-les-suissesses-manquent-le-coche-dans-le-colorado-29447098.html
+ski-alpin-camille-rast-se-rejouit-du-slalom-nocturne-de-courchevel-fra-29454284.html
 ski-alpin-coupe-du-monde-la-nouvelle-saison-s-est-ouverte-avec-une-victoire-de-braathen-bra-devant-les-suisses-en-geant-a-solden-aut-29396191.html
 ski-alpin-coupe-du-monde-paula-moltzan-usa-s-impose-camille-rast-sui-6e-29396192.html
 ski-alpin-hommage-a-la-legende-du-ski-suisse-roland-collombin-qui-s-en-est-alle-29301456.html
+ski-alpin-immersion-au-c-ur-de-la-competition-avec-tanguy-nef-29454286.html
 ski-alpin-kranjska-gora-slo-un-double-geant-slalom-pour-camille-rast-sui-29107472.html
+ski-alpin-l-equipe-suisse-feminine-de-vitesse-decimee-par-les-blessures-et-les-departs-a-la-retraite-29454283.html
 ski-alpin-la-preparation-de-la-nouvelle-saison-pour-loic-meillard-29342273.html
 ski-alpin-lara-gut-met-officiellement-un-terme-a-sa-carriere-l-analyse-de-patrice-morisod-1-2-29324109.html
 ski-alpin-lara-gut-met-officiellement-un-terme-a-sa-carriere-l-analyse-de-patrice-morisod-2-2-29324111.html
@@ -1242,6 +1258,8 @@ ski-alpin-les-preparatifs-des-championnats-du-monde-une-sorte-de-depart-avant-l-
 ski-alpin-marc-rochat-range-ses-skis-apres-105-depart-en-coupe-du-monde-29389509.html
 ski-alpin-mondiaux-dans-les-coulisses-de-la-preparation-de-tanguy-nef-29349144.html
 ski-alpin-portrait-de-sue-piller-jeune-promesse-fribourgeoise-de-21-ans-et-deja-une-6eme-place-en-coupe-du-monde-29369000.html
+ski-alpin-saint-moritz-lauren-macuga-usa-remporte-le-super-g-seule-epreuve-disputee-29454282.html
+ski-alpin-saint-moritz-les-courses-feminines-annulees-a-cause-de-la-meteo-29454281.html
 ski-alpin-slalom-de-levi-fin-loic-meillard-3e-seule-satisfaction-suisse-du-week-end-29416764.html
 ski-alpin-slalom-de-levi-fin-lucas-braathen-bra-au-dessus-de-la-melee-29416765.html
 ski-alpin-slalom-de-levi-fin-rast-et-holdener-seulement-11e-et-10e-29416766.html
@@ -1278,6 +1296,7 @@ sport-dimanche-13-12-2026-29441970.html
 sport-dimanche-16-08-2026-29326153.html
 sport-dimanche-18-10-2026-29384998.html
 sport-dimanche-20-09-2026-29358364.html
+sport-dimanche-20-12-2026-29449588.html
 sport-dimanche-2026-29398383.html
 sport-dimanche-22-11-2026-29419401.html
 sport-dimanche-23-08-2026-29331977.html
@@ -1304,6 +1323,7 @@ stephane-beneyton-un-cameraman-unique-a-athletissima-29342817.html
 stephane-de-almeida-faire-partie-de-ce-jeu-la-c-est-incroyable-29268356.html
 stephane-kharraji-operateur-steadicam-a-athletissima-29342783.html
 steve-guerdat-sui-parle-de-son-rapport-a-la-popularite-29447090.html
+steve-rouiller-on-est-loin-de-nos-objectifs-29454221.html
 suisse-argentine-vu-par-nos-commentateurs-29301847.html
 suisse-canada-la-reaction-de-nos-commentateurs-29286430.html
 suisse-finlande-1-3-le-resume-du-match-29407365.html
@@ -1318,7 +1338,12 @@ super-league-11e-journee-lugano-continue-sur-sa-lancee-apres-la-correction-infli
 super-league-11e-journee-resultats-et-classement-29396207.html
 super-league-11e-journee-servette-s-impose-2-1-contre-vaduz-29396205.html
 super-league-11e-journee-sion-bat-lausanne-1-0-29396204.html
+super-league-ls-st-gall-2-2-match-nul-a-la-tuiliere-29454292.html
 super-league-saint-gall-servette-2-1-le-resume-de-la-rencontre-29401620.html
+super-league-servette-yb-1-2-interview-d-essende-serial-buteur-de-young-boys-29454290.html
+super-league-servette-yb-1-2-les-grenat-n-y-arrivent-plus-avec-un-7e-match-sans-victoire-avant-la-treve-29454289.html
+super-league-thoune-sion-0-1-les-valaisans-confortent-leur-3e-place-au-classement-29454291.html
+super-league-vaduz-lugano-2-2-les-tessinois-egarent-des-points-et-laissent-la-tete-du-classement-a-yb-29454293.html
 sydney-schertenleib-reagit-a-un-message-de-djourou-29433540.html
 t-as-quoi-dans-ton-phone-zachary-athekame-29413309.html
 tampere-fin-1-4-suisse-slovaquie-3-2-ap-le-resume-de-la-rencontre-29444633.html
@@ -1337,6 +1362,8 @@ tennis-carlos-alcaraz-esp-remporte-son-29e-titre-face-a-un-coriace-ben-shelton-u
 tennis-clin-d-il-de-l-equipe-de-suisse-des-moins-de-15-ans-a-l-occasion-de-l-anniversaire-de-roger-federer-29324100.html
 tennis-djokovic-peut-egaler-federer-a-bale-avec-un-103e-titre-atp-29396524.html
 tennis-gstaad-29305951.html
+tennis-one-last-backhand-stan-wawrinka-a-fait-ses-adieux-au-tennis-lors-d-un-veritable-show-a-palexpo-29454276.html
+tennis-one-last-backhand-une-soiree-riche-en-emotions-pour-la-famille-les-amis-et-guy-parmelin-29454277.html
 tennis-roger-federer-intronise-au-hall-of-fame-le-pantheon-du-tennis-29342260.html
 tennis-stan-wawrinka-livre-ses-impressions-apres-son-dernier-match-29398929.html
 tennis-united-cup-les-suisses-sortent-face-a-la-pologne-malgre-une-bencic-et-un-wawrinka-plutot-convaincants-29115003.html
