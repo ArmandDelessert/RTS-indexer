@@ -101,6 +101,7 @@ reportage-a-paris-ou-se-tient-une-nouvelle-grande-manifestation-des-lyceens-2937
 reportage-a-prilly-malley-qui-inaugure-la-tour-la-plus-haute-de-suisse-romande-29399692.html
 reportage-a-rio-de-janeiro-ou-les-partisans-de-lula-fetent-sa-reelection-a-la-tete-du-bresil-29396853.html
 reportage-a-un-cours-d-escrime-pour-femmes-atteintes-de-cancer-du-sein-29384011.html
+reportage-au-cret-du-locle-dans-une-usine-qui-fabrique-des-millions-de-cartes-bancaires-29460246.html
 reportage-dans-la-ville-lybienne-de-derna-reconstruite-trois-ans-apres-son-inondation-29356509.html
 reportage-dans-le-val-de-nendaz-vs-ou-des-chercheurs-suisses-suivent-l-evolution-du-permafrost-apres-la-canicule-29343941.html
 reportage-dans-les-usines-lockheed-martin-de-fort-worth-pres-de-dallas-qui-construisent-les-f-35-29363799.html
@@ -138,6 +139,7 @@ retour-de-flamme-29259027.html
 retour-de-l-eclairage-public-la-nuit-a-neuchatel-pour-quelles-raisons-29393569.html
 retrospective-2026-l-affaire-nvidia-29458758.html
 retrospective-2026-l-affaire-patrick-bruel-29459165.html
+retrospective-2026-l-ia-va-t-elle-nous-tuer-29460871.html
 retrospective-2026-la-coupe-du-monde-de-football-une-fete-gachee-29459913.html
 retrospective-2026-retour-sur-un-ete-caniculaire-29459549.html
 retrouver-l-amour-29353523.html
@@ -307,6 +309,8 @@ rtsreligion-la-sagrada-familia-2-5-comment-poursuivre-la-construction-sans-les-m
 rtsreligion-la-sagrada-familia-3-5-la-construction-de-la-tour-de-jesus-christ-29315277.html
 rtsreligion-la-sagrada-familia-4-5-antoni-gaudi-visionnaire-et-homme-de-foi-29316115.html
 rtsreligion-la-sagrada-familia-5-5-antoni-gaudi-pourrait-t-il-etre-canonise-29317057.html
+rtsreligion-la-vie-spirituelle-de-jean-villard-gilles-1-5-29460106.html
+rtsreligion-la-vie-spirituelle-de-jean-villard-gilles-2-5-29461129.html
 rtsreligion-le-cancer-de-leon-xiv-bouscule-la-cadence-du-pontificat-29386105.html
 rtsreligion-le-collecteur-d-ame-ukrainien-s-en-est-alle-29338418.html
 rtsreligion-le-developpement-de-l-eglise-orthodoxe-russe-en-afrique-29129950.html
